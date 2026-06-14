@@ -1,1 +1,255 @@
-https://github.com/Hussii7/Granny-Nurse-Escape-GDD-.git
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Game Design Document - Granny: Nurse Escape (Cyberpunk Neon)</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&family=Ubuntu:ital,wght@0,400;0,700;1,400&display=swap');
+
+        @page {
+            size: A4;
+            margin: 20mm 15mm;
+            background-color: #0b0f19;
+        }
+        
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #0b0f19;
+            color: #cbd5e1;
+            font-family: 'Ubuntu', sans-serif;
+            font-size: 11pt;
+            line-height: 1.6;
+        }
+
+        .header-container {
+            padding: 35px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            border-bottom: 3px solid #f43f5e;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            color: #f43f5e;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 24pt;
+            margin: 0 0 5px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 800;
+        }
+
+        .subtitle {
+            color: #00f2fe;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 13pt;
+            margin: 0 0 20px 0;
+            letter-spacing: 1px;
+        }
+
+        .meta-table {
+            display: table;
+            width: 100%;
+            font-size: 10pt;
+            border-top: 1px solid #334155;
+            padding-top: 15px;
+        }
+
+        .meta-row {
+            display: table-row;
+        }
+
+        .meta-cell {
+            display: table-cell;
+            padding: 5px 10px;
+            color: #94a3b8;
+        }
+
+        .meta-label {
+            color: #00f2fe;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: bold;
+            font-size: 9pt;
+            width: 15%;
+        }
+
+        h2 {
+            color: #00f2fe;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 15pt;
+            margin: 35px 0 15px 0;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #334155;
+            text-transform: uppercase;
+        }
+
+        h3 {
+            color: #f43f5e;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 11.5pt;
+            margin: 25px 0 10px 0;
+            text-transform: uppercase;
+        }
+
+        p {
+            margin: 0 0 12px 0;
+            text-align: justify;
+        }
+
+        ul {
+            margin: 0 0 15px 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        strong {
+            color: #fff;
+        }
+
+        .blockquote-box {
+            background-color: #111827;
+            border-left: 4px solid #f43f5e;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .lang-tag {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: bold;
+            color: #00f2fe;
+            text-transform: uppercase;
+            font-size: 9pt;
+            display: block;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .footer-note {
+            margin-top: 40px;
+            padding: 15px;
+            background-color: #0f172a;
+            border: 1px solid #1e293b;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 9pt;
+            color: #64748b;
+            text-align: center;
+            letter-spacing: 1px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-container">
+        <h1>Game Design Document</h1>
+        <div class="subtitle">Granny: Nurse Escape</div>
+        
+        <div class="meta-table">
+            <div class="meta-row">
+                <div class="meta-cell meta-label">JANR:</div>
+                <div class="meta-cell">Stealth / Survival Horror</div>
+                <div class="meta-cell meta-label">PLATFORMA:</div>
+                <div class="meta-cell">PC (Windows / Linux) — UE4.27</div>
+            </div>
+            <div class="meta-row">
+                <div class="meta-cell meta-label">OYUNÇU:</div>
+                <div class="meta-cell">Tək nəfərlik (Single-player)</div>
+                <div class="meta-cell meta-label">DİLLƏR:</div>
+                <div class="meta-cell">İngiliscə (Səsləndirmə), Türkcə (Altyazı)</div>
+            </div>
+        </div>
+    </div>
+
+    <h2>1. Hekayə (Story)</h2>
+    
+    <h3>Hissə 1 – Evin Yaxınlığı (İnteraktiv Cinematic)</h3>
+    <p>Hava tam qaranlıq, dumanlı və fırtınalıdır. Göydə ildırımlar çaxır. Oyunçu (Köhnə qurban) illər sonra qorxu və maraq içində meşəlik yolla köhnə Granny evinə yaxınlaşır. Kamera yüngülcə titrəyir, personajın qorxudan nəfəs alışı eşidilir. Evin həyətinə addım atan kimi qəribə bir səs eşidir. Tedirgin olub qəfil arxasına dönür... Və düz arxasında qorxunc, zombi kimi mutasiyaya uğramış Marleni (Nurse) görür! Marlene qışqıraraq üstümüzə atılır. Ekran qaralır.</p>
+
+    <h3>Hissə 2 – Evdə Oyanış və İlk Gündəlik</h3>
+    <p>Ekran yavaş-yavaş açılır. Personajımız gözünü evin daxilində açır, amma hələ tam özündə deyil (Kamera yellənir). Ayağa qalxır və qeyri-ixtiyari olaraq yuxarı mərtəbəyə – o məşhur oyanma otağına doğru gedir. Masanın üzərində Granny-nin qanlı, köhnə gündəliyi durur. Oyunçu yaxınlaşır və oxumağa başlayır:</p>
+    
+    <div class="blockquote-box">
+        <span class="lang-tag">// DATA LOG: GRANNY'S JOURNAL</span>
+        "He escaped from my hands, but it doesn't matter. I caught a new one. This one is a girl, and she is a nurse. Testing my new experiments on her will be much better and more effective... I don't know how much time has passed, but torturing and experimenting on her is wonderful. Yesterday, I found a very old potion and gave it to her. Today, she seemed a bit aggressive. I guess she can't handle the torture and experiments anymore, ha ha! She is still making strange, zombie-like noises. This potion I found is probably some kind of ancient poison... Ahh! A very loud and strange noise just came from below. Let me go and check quickly, I will come back and continue writing my journal... Something happened to her..."
+    </div>
+
+    <div class="blockquote-box">
+        <span class="lang-tag">// TÜRKÇƏ ALTYAZI (QİSA):</span>
+        "Elimden kaçtı ama önemli değil. Yenisini yakaladım. Bu bir kız ve hemşire... Dün çok eski bir iksir buldum ve ona verdim. Bugün agresifleşmişti... Aşağıdan çok yüksek ve garip bir ses geldi... Ona bir şeyler oldu..."
+    </div>
+
+    <h3>Hissə 3 – Pəncərədəki Kölgə və Qarşılaşma</h3>
+    <p>Gündəlik oxunub bitən andaca çöldə dəhşətli bir ildırım çaxır! Pəncərədən içəri güclü işıq düşür və cəmi bir anlıq pəncərənin şüşəsində Marlenin qorxunc siması görünür və yox olur. Personaj dəhşətlə geri çəkilir.</p>
+    <p>Qorxu içində otaqdan çıxıb pilləkənlərlə yavaş-yavaş 1-ci mərtəbəyə enirik və bir küncə sıxılırıq. Bu an pilləkənlərin yuxarısından Marlene (Nurse) görünür. Ağır, zombi kimi, amma qəzəblə aşağı düşür. Tam qarşımıza gəlib bizə baxaraq danışmağa başlayır:</p>
+
+    <div class="blockquote-box">
+        <span class="lang-tag">// AUDIO INTERCEPT: MARLENE</span>
+        "You? It's you... Granny showed me your picture every single time and talked about you. You made a huge mistake by coming back here. It is YOUR fault that I am in this state! If you hadn't escaped from Granny's hands, she would never have caught me... I wouldn't be in this miserable state!"
+    </div>
+
+    <div class="blockquote-box">
+        <span class="lang-tag">// TÜRKÇƏ ALTYAZI:</span>
+        "Sen? Sensin... Granny bana her seferinde senin fotoğrafını gösterdi. Buraya tekrar gelerek çok büyük bir hata yaptın. Benim bu halde olmam senin suçun! Eğer sen kaçmasaydın, Granny beni asla yakalamazdı!"
+    </div>
+    
+    <p>Sözünü bitirən andaca Marlene inanılmaz bir sürətlə (Jumpscare) birbaşa kameranın (bizim) üstümüzə şığıyır! Ekran qaranlığa bürünür və səs kəsilir. TITLE CARD: <strong>GRANNY: NURSE ESCAPE</strong>.</p>
+
+    <h3>Hissə 4 – Gameplay Başlanğıcı</h3>
+    <p>Ekran açılır. Personajımız yenidən o köhnə otaqdakı yataqda ayılır. Artıq ekranda fənər və stamina barları görünür, idarəetmə tamamilə oyunçuya keçir. 1-ci gün başlayır.</p>
+    <p>İndi hədəf: Gizlənmək, UV işığı ilə gizli kodları tapmaq, yeni otaqları araşdırmaq və Marlenin yarımçıq qalan qaçış planını tamamlayıb evdən sağ çıxmaqdır!</p>
+
+    <h2>2. Karakter Mexanikaları</h2>
+    <ul>
+        <li><strong>Sprint:</strong> Stamina sistemi ilə məhdudlaşdırılmış qaçış, tükəndikdə yorğunluq effekti işə düşür.</li>
+        <li><strong>Crouch:</strong> Əyilmə mexanikası – oyunçunun çıxardığı səs minimuma enir, görünmə riski azalır.</li>
+        <li><strong>Jump:</strong> Zıplama mexanikası – bəzi kiçik xəritə maneələrini aşmaq üçün istifadə olunur.</li>
+        <li><strong>Kamera sallanması:</strong> Yorğunluq və ya yaxın təhlükə (Marlene yaxınlaşdıqda) anında kameranın titrəməsi effekti.</li>
+        <li><strong>Ayaq səsləri:</strong> Səth tipinə görə (taxta xırıltısı, beton, xalça) fərqli akustik səslər çıxır.</li>
+        <li><strong>Fənər:</strong> Tamamilə qaranlıq mühitdə irəliləmək üçün məcburi element.</li>
+        <li><strong>Batareya sistemi:</strong> Fənər enerjisinin zamanla azalması və resurs menecmenti.</li>
+        <li><strong>Random batareya spawn:</strong> Batareyaların evin fərqli yerlərində, təsadüfi qaydada peyda olması.</li>
+    </ul>
+
+    <h2>3. UV Kod Tapmacası</h2>
+    <ul>
+        <li>Divarlardakı bəzi qırmızı dairəvi tabloların daxilində gizli və görünməz kodlar yerləşir.</li>
+        <li>Fənərin xüsusi UV işığı rejimi aktivləşdirildikdə bu kodlar parıldayaraq görünür hala gəlir.</li>
+        <li>Hər oyunda kod 4-5 lokasiyadan tamamilə random olaraq yalnız birinə yerləşdirilir.</li>
+        <li>Digər boş qalan dairələrdə UV işığı yandırılsa belə, heç bir simvol əks olunmur.</li>
+    </ul>
+
+    <h2>4. Düşmən AI – Marlene (Mutasiyaya uğramış Tibb Bacısı)</h2>
+    <ul>
+        <li><strong>Səs Sensoru:</strong> Əşyaların düşmə səsinə və taxta döşəmənin xırıltısına dərhal reaksiya verib səsə tərəf yönəlmə.</li>
+        <li><strong>İşıq Sızması Reaksiyası:</strong> Qapı şüşələrindən, pərdə kənarlarından sızan fənər işığı ləkəsini görüb şübhələnmə.</li>
+        <li><strong>UV Reaksiyası:</strong> Çox yaxın məsafədə UV işığı yandırılarsa, düşmənin aqressivləşərək hücuma keçməsi.</li>
+        <li><strong>Yaddaş Sistemi:</strong> Şübhəli zonada 5-10 saniyə aktiv axtarış apardıqdan sonra yenidən normal patrula qayıtma.</li>
+    </ul>
+
+    <h2>5. Mühit (Granny-nin Evi)</h2>
+    <ul>
+        <li>Qaranlıq, köhnə taxta ev arxitekturası, şüşəli qapılar, qorxulu tablolar və sıx otaqlar.</li>
+        <li><strong>Xəritə Bölgələri:</strong> Zirzəmi (Oyanış), Yuxarı mərtəbə (Gündəlik masası), 1-ci mərtəbə (Çıxış).</li>
+    </ul>
+
+    <h2>6. Oyunun Məqsədi (Objective)</h2>
+    <ul>
+        <li><strong>Əsas məqsəd:</strong> Evin içindəki təhlükələrdən qorunaraq evdən sağ çıxmaq.</li>
+        <li><strong>Aralıq hədəflər:</strong> Batareya və UV kodunu tapmaq, Marlenin keçmiş qaçış planının izlərini tamamlamaq.</li>
+    </ul>
+
+    <div class="footer-note">
+        // REVISION DATE: 2026 // PROJECT STATUS: READY FOR DEVELOPMENT // END OF INTERFACE
+    </div>
+
+</body>
+</html>
